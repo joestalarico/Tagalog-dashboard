@@ -21,7 +21,7 @@ The authoritative complete historical record is privately archived in Google Dri
 4. Verify JSON, expected current fields, preserved history and changed files; commit. Check exact commit's Pages build and deploy success and public display if possible; report anything unverified.
 5. No completion credit or advancement without verified evidence. No automatic background sync claims.
 
-Current method: vocabulary consolidation pause (zero new items, frozen counters) until learner explicitly requests resumption. Then introduce one productive focus family at a time, with three verified completed-lesson exposures and delayed alternate-family introduction; use verb/pronoun chunks and spaced retrieval. Historical root-level counts remain intact.
+Historical vocabulary: root/focus-family counts and the former three-exposure method are archived, not active teaching rules. Current speaking-phrase practice is separate and follows the Living Tracker: keep one active phrase, introduce at most two in any rolling seven days, and graduate only after two meaning-clear independent uses in different contexts on separate later days, with one at least three days after teaching. Introduction-day and coached uses do not count.
 
 Canonical live documents:
 - [Master Reference v3.7](https://docs.google.com/document/d/1MOyRVMFn72GXBAuu1O3LfTILDmimF82Uk784x8j-etE/edit) — teaching method.
