@@ -1,12 +1,12 @@
 {
   "date": "December 24, 2026 · Production + CI · Effective duration unverified",
-  "productionStatus": "Active phrase — 0/2 delayed checks",
+  "productionStatus": "Awaiting fair review — 0/2; one teaching slot open",
   "productionSubtitle": "3 PRIME / 4 BUILD / 7 SPEAK / 2 RETRIEVE · Optional quick reps",
   "newWords": [
     [
       "Puwede bang mamaya na lang?",
       "Could we do it later instead? · Introduced Dec. 18",
-      "Active · 0/2 delayed checks · Dec. 20 supported alternate; Dec. 21–23 skipped by tutor; Dec. 24 first PRIME cue administered, partial “Pwede ka bang ... mamaya,” then correct modeled repetition, no credit or clean miss · next eligible later-date check is first PRIME prompt · no second active phrase"
+      "Awaiting fair review · 0/2 delayed checks (not graduated) · Dec. 20 supported alternate; Dec. 21–23 tutor skipped; Dec. 24 interrupted before model; no credit or clean miss · first PRIME or independent unmodeled use anywhere in live production · one new teaching slot open unless a fair recall shows genuine difficulty"
     ],
     [
       "Magbibigay ako ng oras",
@@ -44,7 +44,7 @@
   "queue": [
     [
       "Next production",
-      "Production: PRIME FIRST PROMPT (before any other learner task): “A friend asks to meet for coffee right now, but you need more time. Ask whether you can do it later instead.” Active Puwede bang mamaya na lang? — 0/2 delayed checks (Dec. 18 intro; Dec. 20 supported alternate; Dec. 21–23 skipped; Dec. 24 partial first attempt, then modeled). Wait for the complete first response without a Tagalog starter; record exact first attempt and cue level, accept valid alternatives without target credit, model once only if needed and move on. No same-day retry for credit. Finish PRIME with one fresh familiar makipag-usap sa or hatid cue, not repeated borrowing/traffic/store/departure scripts. BUILD: one modal + base contrast in a new context (e.g. Puwede ko bang hiramin vs hiniram ko), supported try and fresh application; no new phrase while active slot remains occupied, no echo/perfection gate. SPEAK: one fresh reciprocal family outing (e.g. planning a visit to relatives), one realistic twist, follow learner choices in Tagalog. English framing/feedback; wait for complete turns and defer correction unless meaning breaks. RETRIEVE: one or two fresh independent English cues (modal + base or another observed difficulty), then close; never recycle exact modeled sentences as transfer or backtrack. Keep graduated May iba pa bang paraan? for spaced review around Dec. 29. Two independent target successes on separate later dates, one on/after Dec. 21, required for graduation. If active timing cannot be verified, advance by activity gates, not claimed minutes. No new phrase or method change."
+      "Production: ALL LIVE VOICE. PRIME first English cue: “A friend asks to meet for coffee right now, but you need more time. Ask whether you can do it later instead.” Puwede bang mamaya na lang? is awaiting fair review at 0/2, not graduated (Dec. 18 intro; Dec. 20 supported alternate; Dec. 21–23 skipped; Dec. 24 interrupted/model). Wait for a full answer; no advance credit from a model. A clear unmodeled target use anywhere in production before modeling can count. Use remaining PRIME for one fresh familiar makipag-usap sa or hatid cue. BUILD: teaching slot is now open for ONE useful new reusable phrase using familiar vocabulary, if rolling seven-day cap permits; if the PRIME check instead reveals genuine retrieval difficulty, return the pending phrase to active teaching and use its familiar-frame expansion, no new phrase. SPEAK: reciprocal family outing, one realistic twist, follow Joe’s choices; no translation drill or unnecessary correction. RETRIEVE: one or two fresh independent cues, feedback, close. Keep May iba pa bang paraan? spaced review about Dec. 29. Two independent later-date target uses in different contexts, one on/after Dec. 21, still required for Puwede graduation. No added prompts or mode switching; audit scores actual unmodeled answers. If active time is unavailable use activity gates."
     ],
     [
       "Exposure credit",
@@ -52,7 +52,7 @@
     ],
     [
       "Graduation",
-      "Two successful uses on separate later dates in fresh situations without a Tagalog cue, at least one three or more days after introduction. Then spaced review about a week later; introduce another in the next eligible production lesson only if the seven-day cap allows."
+      "Two independent meaning-clear target uses on separate later dates in different contexts, one at least three days after introduction; any eligible unmodeled production use counts. Graduate to spaced review about a week later. One pending fair review for repeated tutor failures only, retains score; one active teaching phrase and at most two introductions per rolling seven days. Genuine difficulty means prioritize practice, not more new material."
     ],
     [
       "Retention",
@@ -60,7 +60,7 @@
     ],
     [
       "Method",
-      "3/4/7/2: PRIME first prompt is due independent active-phrase check (replaces one warm-up cue), then familiar frames; BUILD supported expansion or new phrase only if slot open at startup; SPEAK one reciprocal scenario with a realistic twist and deferred feedback; RETRIEVE fresh independent transfer. Target one recurring difficulty (occasionally two closely related points): brief English explanation at a phase boundary and later unmodeled retest in a fresh context. Accept optional nuances and valid alternatives; no forced repeats or interruption of protected SPEAK. English framing; advance by activity if active timing is unavailable."
+      "3/4/7/2: PRIME due check first plus existing familiar review; BUILD expansion or one eligible new pattern if teaching slot open; SPEAK reciprocal scene; RETRIEVE fresh independent transfer. All live Voice; count eligible unmodeled use anywhere, audit exact evidence. No extra exercise, forced repetition, claimed time or learner penalty for tutor-caused unscorable checks."
     ],
     [
       "Next CI",
